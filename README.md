@@ -358,12 +358,9 @@ Agentic AI/
     test_environment.py
     test_agentic_app.py
     test_cli.py
-  docs/
-    desain_C_agentic_ai.txt
 ```
 
 ## Dokumen terkait
 
 - `agentic_ai/README.md` — detail graph, kontrak tool, skenario, dan
   penanganan kegagalan.
-- `docs/desain_C_agentic_ai.txt` — dokumen desain awal Version C.
